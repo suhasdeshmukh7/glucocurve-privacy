@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GlucoCurve Privacy Policy</title>
+<meta name="description" content="How the GlucoCurve iOS app handles your meal log and Apple Health data.">
+<style>
+  :root { --brand: #0E8A8F; --text: #1d1d1f; --muted: #5f6368; --line: #e3e5e8; --bg: #ffffff; --soft: #f5f7f8; }
+  @media (prefers-color-scheme: dark) {
+    :root { --brand: #40C2C7; --text: #f2f2f2; --muted: #a8adb3; --line: #33373b; --bg: #121314; --soft: #1c1e20; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 48px 20px 64px; }
+  h1 { color: var(--brand); font-size: 2rem; line-height: 1.2; margin: 0 0 8px; }
+  h2 { font-size: 1.25rem; margin: 40px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+  .meta { color: var(--muted); margin: 0 0 24px; }
+  a { color: var(--brand); }
+  ul { padding-left: 1.25em; }
+  li { margin: 4px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { background: var(--soft); font-weight: 600; }
+  .table-wrap { overflow-x: auto; }
+  footer { color: var(--muted); font-size: 0.9rem; margin-top: 48px; }
+</style>
+</head>
+<body>
+<main>
+<h1>GlucoCurve Privacy Policy</h1>
+<p class="meta">Effective date: December 6, 2026 · Developer: Suhas Deshmukh</p>
+
+<h2>Summary</h2>
+<p>GlucoCurve keeps your meal log on your iPhone. It has no accounts, shows no ads, sells no data and contains no tracking or analytics tools.</p>
+<ul>
+  <li>Your meals, glucose readings and step counts are stored only on your device.</li>
+  <li>With your permission, GlucoCurve reads glucose, steps and active energy from Apple Health. It never writes to Apple Health.</li>
+  <li>If you turn on AI notes, the details of one meal are sent to our server and to Anthropic to write a short note. Our server does not keep your meal details.</li>
+</ul>
+<p>This policy explains what GlucoCurve uses, where it goes, and the choices you have.</p>
+
+<h2>Information the app uses</h2>
+<p>Everything GlucoCurve uses is kept on your device unless you turn on AI notes.</p>
+<div class="table-wrap"><table>
+  <tr><th>Information</th><th>Where it comes from</th><th>Where it is kept</th></tr>
+  <tr><td>Meal descriptions and meal times</td><td>You type them</td><td>Your device</td></tr>
+  <tr><td>Glucose readings from 30 minutes before to 2 hours after each meal (mg/dL)</td><td>Apple Health, with your permission</td><td>Your device</td></tr>
+  <tr><td>Steps and active energy in the 2 hours after each meal</td><td>Apple Health, with your permission</td><td>Your device</td></tr>
+  <tr><td>Summary numbers, curve labels, notes and tips</td><td>Calculated by the app, or written by AI notes if you turn them on</td><td>Your device</td></tr>
+</table></div>
+<p>GlucoCurve does not collect your name, email address, contacts, location, photos or payment details.</p>
+
+<h2>Apple Health data</h2>
+<p>GlucoCurve only reads from Apple Health, and only the data types you allow.</p>
+<ul>
+  <li><strong>Data types:</strong> Blood Glucose, Steps and Active Energy. You choose which to allow on the iOS permission screen.</li>
+  <li><strong>Time window:</strong> only readings from 30 minutes before to 2 hours after each meal you log.</li>
+  <li><strong>Read-only:</strong> GlucoCurve never writes or changes data in Apple Health.</li>
+  <li><strong>Change your choice at any time:</strong> Settings → Health → Data Access &amp; Devices → GlucoCurve.</li>
+</ul>
+<p>Data from Apple Health is never used for advertising or marketing, never sold, and never shared with data brokers. GlucoCurve does not store it in iCloud. It leaves your device only as described under AI notes, to provide a feature you turned on.</p>
+
+<h2>AI notes (optional)</h2>
+<p>AI notes are off unless you turn them on. When they are on, each meal you log is sent once to our server so that an AI model can write a short note about it.</p>
+<p>Our server is a small program run by Suhas Deshmukh on Cloudflare's network. For each meal, the app sends it:</p>
+<div class="table-wrap"><table>
+  <tr><th>Sent</th><th>Why</th></tr>
+  <tr><td>The meal description you typed (up to 200 characters)</td><td>To write the note</td></tr>
+  <tr><td>The curve label and the before-eating, highest and rise values (mg/dL)</td><td>To write the note</td></tr>
+  <tr><td>Steps in the 2 hours after the meal</td><td>To write the note</td></tr>
+  <tr><td>A random identifier Apple creates for GlucoCurve on your device (identifierForVendor)</td><td>To apply a daily limit per device. It is not sent to Anthropic.</td></tr>
+</table></div>
+<p>Our server passes the meal details, without the device identifier, to Anthropic, which provides the Claude AI model. It then returns the note to the app.</p>
+<ul>
+  <li><strong>Not sent:</strong> your name, email address, location, the meal time, other meals, or your Apple Health history.</li>
+  <li><strong>What our server keeps:</strong> no meal details. It keeps only a count of requests per device identifier for the current day (UTC), deleted at the start of the next day.</li>
+  <li><strong>Cloudflare</strong> processes network information such as your IP address to deliver the request, under the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy policy</a>.</li>
+  <li><strong>Anthropic</strong> processes the meal details to write the note, under its commercial terms and the <a href="https://www.anthropic.com/legal/privacy">Anthropic privacy policy</a>. Under those terms, data sent through its API is not used to train its models.</li>
+</ul>
+<p>To turn AI notes on or off: on the main screen, tap the … menu, choose AI notes, and use the switch. When they are off, the app writes its notes on your device and sends nothing.</p>
+
+<h2>What GlucoCurve does not do</h2>
+<ul>
+  <li>No accounts, sign-up or login.</li>
+  <li>No advertising, and no advertising identifiers.</li>
+  <li>No analytics, crash-reporting or tracking tools from other companies.</li>
+  <li>No tracking across other companies' apps or websites.</li>
+  <li>No selling, renting or sharing of your information for marketing.</li>
+</ul>
+
+<h2>Storage, retention and deletion</h2>
+<p>Your meal log stays in GlucoCurve's private storage on your device until you delete it.</p>
+<ul>
+  <li><strong>Delete one meal:</strong> tap ⋯ on its card, then Delete meal.</li>
+  <li><strong>Delete all meals:</strong> the … menu, then Delete all meals.</li>
+  <li><strong>Delete everything:</strong> delete the app. This removes all of its data from your device.</li>
+  <li><strong>Device backups:</strong> if you back up your iPhone with iCloud Backup or to a computer, the backup may include GlucoCurve's data. Apple handles those backups under your backup settings.</li>
+  <li><strong>Apple Health:</strong> readings in Apple Health are managed by Apple Health, not by GlucoCurve. Deleting GlucoCurve does not delete them.</li>
+  <li><strong>Our server:</strong> keeps no meal details. Daily request counts are deleted every day.</li>
+</ul>
+
+<h2>Your choices and rights</h2>
+<p>You control your data in the app itself: you can change Apple Health access, turn AI notes off, and delete meals at any time.</p>
+<p>We use health information only with your consent: the Apple Health permission you give, and turning on AI notes. You can withdraw that consent the same way, and it does not affect anything done before.</p>
+<p>Depending on where you live, for example the EU, UK or California, you may have the right to access, correct, delete or move your information, and to object to its use. GlucoCurve holds no accounts and keeps no meal details on its servers, so most information is only on your device, where you can view and delete it. For any request or question, contact us using the details below. We will reply within 30 days.</p>
+<p>When AI notes are on, Cloudflare and Anthropic may process meal details in the United States and other countries, under safeguards described in their privacy policies.</p>
+
+<h2>Children</h2>
+<p>GlucoCurve is not meant for children under 13, or under 16 in the EU and UK. We do not knowingly collect information from them. If you think a child has used AI notes, contact us.</p>
+
+<h2>Security</h2>
+<p>Your meal log is protected by iOS's built-in encryption when your iPhone has a passcode. AI notes are sent over encrypted HTTPS connections, and our server accepts requests only from the GlucoCurve app. No system is perfectly secure, so we send as little information as the feature needs.</p>
+
+<h2>Not medical advice</h2>
+<p>GlucoCurve is a general-wellness app. Its numbers, labels and notes help you compare your own meals. They are not medical measurements, diagnoses or treatment advice. Talk to a qualified health professional about your health.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, we will update this page and its effective date. If a change affects what leaves your device, we will tell you in the app before it applies.</p>
+
+<h2>Contact</h2>
+<p>Suhas Deshmukh<br>
+Email: <a href="mailto:suhasdeshmukh7usa@gmail.com">suhasdeshmukh7usa@gmail.com</a><br>
+Country: United States</p>
+
+<footer>© 2026 Suhas Deshmukh</footer>
+</main>
+</body>
+</html>
